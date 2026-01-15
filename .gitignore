@@ -1,0 +1,23 @@
+# Secrets and sensitive files
+# ===============================
+
+# Contains secret keys originally from settings.py
+.secrets
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Local database (not for version control)
+db.sqlite3
+
+# Log files
+*.log
+
+# Editor/IDE settings
+.vscode/
+
+# Virtual environment
+env/
+.venv/
+venv/
